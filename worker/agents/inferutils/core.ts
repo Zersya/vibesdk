@@ -285,10 +285,19 @@ export async function getConfigurationForModel(
         providerForcedOverride = provider as AIGatewayProviders;
     }
 
-    const baseURL = await buildGatewayUrl(env, providerForcedOverride);
-
     // Extract the provider name from model name. Model name is of type `provider/model_name`
     const provider = providerForcedOverride || model.split('/')[0];
+
+    // Handle Chutes AI provider with direct endpoint
+    if (provider === 'chutes-ai') {
+        return {
+            baseURL: 'https://llm.chutes.ai/v1',
+            apiKey: env.CHUTES_API_TOKEN,
+        };
+    }
+
+    const baseURL = await buildGatewayUrl(env, providerForcedOverride);
+
     // Try to find API key of type <PROVIDER>_API_KEY else default to CLOUDFLARE_AI_GATEWAY_TOKEN
     // `env` is an interface of type `Env`
     const apiKey = await getApiKey(provider, env, userId);

@@ -63,6 +63,7 @@ import AnthropicLogo from '@/assets/provider-logos/anthropic.svg?react';
 import GoogleLogo from '@/assets/provider-logos/google.svg?react';
 import CerebrasLogo from '@/assets/provider-logos/cerebras.svg?react';
 import CloudflareLogo from '@/assets/provider-logos/cloudflare.svg?react';
+import ChutesAILogo from '@/assets/provider-logos/chutes-ai.svg?react';
 
 export default function SettingsPage() {
 	const { user } = useAuth();
@@ -459,6 +460,7 @@ export default function SettingsPage() {
 		google: GoogleLogo,
 		cerebras: CerebrasLogo,
 		cloudflare: CloudflareLogo,
+		'chutes-ai': ChutesAILogo,
 	};
 
 	const getProviderLogo = (

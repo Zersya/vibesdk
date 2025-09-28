@@ -1,0 +1,17 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="chutes-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Rocket/Chute shape -->
+  <path d="M12 2L8 6V10L12 14L16 10V6L12 2Z" fill="url(#chutes-gradient)" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- AI Brain/Circuit pattern -->
+  <circle cx="12" cy="8" r="1.5" fill="white" opacity="0.9"/>
+  <path d="M10 8H8M16 8H14M12 6V4M12 12V10" stroke="white" stroke-width="1" opacity="0.7"/>
+  <!-- Parachute/Deployment lines -->
+  <path d="M8 14L6 18M12 14V18M16 14L18 18" stroke="url(#chutes-gradient)" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Base platform -->
+  <rect x="10" y="18" width="4" height="2" rx="1" fill="url(#chutes-gradient)" opacity="0.8"/>
+</svg>

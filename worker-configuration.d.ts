@@ -13,6 +13,7 @@ declare namespace Cloudflare {
 		GOOGLE_AI_STUDIO_API_KEY: string;
 		OPENROUTER_API_KEY: string;
 		CEREBRAS_API_KEY: string;
+		CHUTES_API_TOKEN: string;
 		GROQ_API_KEY: string;
 		SANDBOX_SERVICE_API_KEY: string;
 		SANDBOX_SERVICE_TYPE: string;

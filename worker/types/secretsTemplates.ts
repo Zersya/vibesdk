@@ -160,6 +160,20 @@ export function getTemplatesData(): SecretTemplate[] {
 			required: false,
 			category: 'byok',
 		},
+		{
+			id: 'CHUTES_API_TOKEN_BYOK',
+			displayName: 'Chutes AI (BYOK)',
+			envVarName: 'CHUTES_API_TOKEN_BYOK',
+			provider: 'chutes-ai',
+			icon: '🚀',
+			description:
+				'Use your Chutes AI API token for GLM models via direct endpoint',
+			instructions: 'Go to Chutes AI Platform → API Keys → Create new token',
+			placeholder: 'Bearer token or API key',
+			validation: '^.{10,}$',
+			required: false,
+			category: 'byok',
+		},
 
 		// Development Tools
 		{

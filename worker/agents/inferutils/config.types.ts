@@ -35,6 +35,9 @@ export enum AIModels {
     // Cerebras models
     CEREBRAS_GPT_OSS = 'cerebras/gpt-oss-120b',
     CEREBRAS_QWEN_3_CODER = 'cerebras/qwen-3-coder-480b',
+
+    // Chutes AI models
+    CHUTES_GLM_4_5_FP8 = 'chutes-ai/zai-org-glm-4-5-fp8',
 }
 
 export interface ModelConfig {
